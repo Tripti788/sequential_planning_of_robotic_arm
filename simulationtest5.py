@@ -335,4 +335,3 @@ while True:
     else:
         time.sleep(1./240.)  # Normal speed when not recording
 
-
